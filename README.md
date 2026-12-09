@@ -2,6 +2,10 @@
 
 A Roblox game about a growing slime. Players absorb toys and objects, bank them in their lab and grow big enough to take on bigger worlds, all while avoiding the Guardians. It's built in Luau, with about 26,000 lines across 98 scripts.
 
+[![Watch the Slimezilla gameplay video](https://img.youtube.com/vi/AWjfGtwmjN8/maxresdefault.jpg)](https://www.youtube.com/watch?v=AWjfGtwmjN8)
+
+*Click the image to watch the gameplay video on YouTube.*
+
 ## Features
 
 - **Server-authoritative absorption:** 15 times a second, the server checks which objects overlap each slime, applying size ratio, reach and rate limits. A client can never absorb something too far away or too big.
